@@ -3,7 +3,7 @@
 # Запуск: ./check_site.sh [хост]   (по умолчанию localhost)
 
 host="${1:-localhost}"
-port=8081
+port=8082
 url="http://${host}:${port}/"
 
 code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 5 "$url")
